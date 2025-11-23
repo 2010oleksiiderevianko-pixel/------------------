@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #eee;
+  color: #111;
+}
+
+header {
+  padding: 20px;
+  background: #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero {
+  padding: 40px;
+  text-align: center;
+  background: #333;
+}
+
+.grid {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  background: #222;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.slider {
+  position: relative;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.slides {
+  display: flex;
+  transition: 0.3s;
+}
+
+.slides img {
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  background: #0008;
+  border: none;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transform: translateY(-50%);
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+.tabs {
+  padding: 20px;
+}
+
+.tab-buttons button {
+  margin: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.tab-item {
+  display: none;
+}
+
+.tab-item.active {
+  display: block;
+  margin-top: 20px;
+}
+
+.contact form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer {
+  background: #222;
+  text-align: center;
+  padding: 15px;
+}

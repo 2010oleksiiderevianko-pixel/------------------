@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+        <body>
+
+            <div class="wrap">
+            <div class="game">
+                <header>
+                <h1>Space Invaders — прототип</h1>
+                <div class="hud">
+                    <div id="score">Score: 0</div>
+                    <div id="lives">Lives: 3</div>
+                    <div id="level">Level: 1</div>
+                </div>
+                </header>
+
+                <canvas id="c" width="720" height="480"></canvas>
+
+                <div class="controls">
+                <div class="small">Керування: ← → рух, Пробіл — постріл, R — рестарт</div>
+                <div class="center">
+                    <button id="startBtn" class="btn">Start / Restart</button>
+                </div>
+                </div>
+
+            </div>
+            </div>
+
+            <script src="script.js"></script>
+        </body>
+</html>

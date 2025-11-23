@@ -1,0 +1,12 @@
+body{
+    transition: 5s;
+}
+.light{
+    background-color: #FFFFFF;
+    color: white;
+}
+
+.dark {
+    background-color: #121212;
+    color: white;
+}

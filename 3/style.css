@@ -1,0 +1,38 @@
+body{
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; 
+}
+
+h1{
+    margin-top: 20px;
+}
+
+#circle{
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: red;
+    display: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#score{
+    font-size: 24px;
+    margin: 10px;
+}
+
+button{
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
